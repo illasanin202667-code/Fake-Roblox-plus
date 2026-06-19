@@ -1,0 +1,6 @@
+{
+  "name": "Roblox Simulator",
+  "description": "Interactive Roblox Simulator featuring Roblox Kids (5-8 yrs), Roblox Select (9-17 yrs), and Roblox Verify (18+ yrs) tiers with authentic avatar customization, simulated play zones, visual chat moderation, and virtual Robux shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
